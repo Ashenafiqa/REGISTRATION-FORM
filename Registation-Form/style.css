@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+    font-family: sans-serif;
+    flex-direction: column;
+} 
+.input-box {
+    position: relative;
+    width: 250px;
+}
+input {
+    width: 100%;
+    padding: 6px;
+    background-color: transparent;
+    border: 2px solid #38bdf8;
+    outline:none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+
+}
+label {
+    position: relative;
+    left: 12px;
+    top: 12px;
+    color: #94a3b8;
+    pointer-events: none;
+    transition: 0.5s;
+    background-color: #0f172a;
+    padding: 0 5px;
+}
+input:focus + label,
+input:valid + label {
+    top: -8px;
+    font-size: 12px;
+    color: #38bdf8;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #38bdf8;
+    border: none;
+    outline:none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+div {
+    border: 2px solid #38bdf8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+footer {
+    border-top: 1px solid #f1f1f1;
+    box-shadow: 0px -2px 3px #f1f1f1;
+    text-align: center;
+    padding: 2rem;
+    color: #94a3b8;
+}
+
+.label {
+  display: inline-block;
+  min-width: 50px;
+  min-height: 20px;
+  background: lightblue;
+}
+h2 {
+    color: #38bdf8;
+    /* if needed a border */
+    /* border: 2px solid #38bdf8; */
+    padding: 5px;
+    border-radius: 8px;
+}
